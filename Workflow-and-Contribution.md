@@ -7,5 +7,5 @@ The division of the different features is handled by a Trello Board that is soon
 There will be different sections that show the work flow. 
 
 To ensure good-working, bug-minimized code, the code has to be reviewed and approved after testing and finishing. 
-Regarding styling criteria, please see the styling page provided by react js itself.
+Regarding styling criteria, please see the styling page provided by Airbnb [here](https://github.com/airbnb/javascript/tree/master/react).
 
